@@ -34,6 +34,15 @@ Leadership revenue packs usually show totals and a handful of variances, so the 
 
 **Screens in the Demo:** Executive Summary · Client Detail · About This Demo
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Recurring Revenue at Stake** | Open decisions across all clients ranked by the recurring revenue at stake. |
+| **FY27 vs FY26 Monthly Recurring Revenue Change** | The largest monthly recurring revenue movements between FY27 and FY26. |
+| **Client MRR and Status** | Every client's monthly recurring revenue line with a status chip. |
+| **Portfolio-Wide Decisions** | Calls that apply to all clients rather than to one account. |
+
 ## How It Works
 
 ```text
